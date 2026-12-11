@@ -1,0 +1,23 @@
+#include <stdio.h>
+int main()
+{
+    int seconds,days,hours,minutes;
+
+    scanf("%d",&seconds);
+
+    days = seconds/86400;
+    seconds = seconds%86400;
+
+    hours = seconds/3600;
+    seconds = seconds%3600;
+
+    minutes = seconds/60;
+    seconds = seconds%60;
+
+    printf("Days = %d\n",days);
+    printf("Hours = %d\n",hours);
+    printf("Minutes = %d\n",minutes);
+    printf("Seconds = %d",seconds);
+
+    return 0;
+}
