@@ -1,0 +1,15 @@
+#include <stdio.h>
+int main()
+{
+    int amount,months,payment,remaining;
+
+    scanf("%d%d",&amount,&months);
+
+    payment = amount/months;
+    remaining = amount%months;
+
+    printf("Monthly payment = %d\n",payment);
+    printf("Remaining amount = %d",remaining);
+
+    return 0;
+}
